@@ -2,8 +2,9 @@
 
 > A curated collection of 175 repositories that inspire my work — covering AI agents, development tools, learning resources, and cutting-edge technologies.
 
-[![GitHub stars](https://img.shields.io/badge/Total%20Stars-175-blue?style=flat-square)](https://github.com/vardhan23v?tab=stars)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-December%202026-green?style=flat-square)](https://github.com/vardhan23v/startdd-stuff-)
+![Total Stars](https://img.shields.io/badge/Total%20Repos-175-blue?style=for-the-badge&logo=github)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-Dec%202026-green?style=for-the-badge&logo=calendar)
+![Categories](https://img.shields.io/badge/Categories-9-orange?style=for-the-badge)
 
 ---
 
